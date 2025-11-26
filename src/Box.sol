@@ -25,11 +25,9 @@ pragma solidity ^0.8.24;
 // view & pure functions
 
 import {Ownable} from "@openzeppelin/contracts/access/Ownable.sol";
-import {ERC20Permit} from "@openzeppelin/contracts/token/ERC20/extensions/ERC20Permit.sol";
 
-contract Box is
-    Ownable // N.B. the DAO is gonna own this contract
-{
+// N.B. the DAO is gonna own this contract
+contract Box is Ownable {
     uint256 private s_number;
 
     event NumberChanged(uint256 number);
